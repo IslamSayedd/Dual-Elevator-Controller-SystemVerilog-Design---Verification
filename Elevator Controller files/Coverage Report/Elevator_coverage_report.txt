@@ -1,0 +1,2399 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /Controller_top/intf
+=== Design Unit: work.Elevator_interface
+=================================================================================
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                         80        76         4    95.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Controller_top/intf --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                      down_call[0]           0           0        0.00 
+                                        up_call[5]           0           0        0.00 
+
+Total Node Count     =         40 
+Toggled Node Count   =         38 
+Untoggled Node Count =          2 
+
+Toggle Coverage      =      95.00% (76 of 80 bins)
+
+=================================================================================
+=== Instance: /Controller_top/DUT/assign_inst
+=== Design Unit: work.Elevator_Assign
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      10        10         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/Controller_top/DUT/assign_inst/no_duplicate_up_assignment_assert
+                     Elevator_Assign.sv(360)            0          1
+/Controller_top/DUT/assign_inst/no_duplicate_down_assignment_assert
+                     Elevator_Assign.sv(369)            0          1
+/Controller_top/DUT/assign_inst/e1_no_invalid_up_assert
+                     Elevator_Assign.sv(378)            0          1
+/Controller_top/DUT/assign_inst/e2_no_invalid_up_assert
+                     Elevator_Assign.sv(387)            0          1
+/Controller_top/DUT/assign_inst/e1_no_invalid_down_assert
+                     Elevator_Assign.sv(396)            0          1
+/Controller_top/DUT/assign_inst/e2_no_invalid_down_assert
+                     Elevator_Assign.sv(405)            0          1
+/Controller_top/DUT/assign_inst/only_e1_free_gets_call_assert
+                     Elevator_Assign.sv(415)            0          1
+/Controller_top/DUT/assign_inst/busy_e1_can_serve_call_assert
+                     Elevator_Assign.sv(425)            0          1
+/Controller_top/DUT/assign_inst/busy_e2_can_serve_call_assert
+                     Elevator_Assign.sv(434)            0          1
+/Controller_top/DUT/assign_inst/equal_distance_e1_priority_assert
+                     Elevator_Assign.sv(444)            0          1
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        50        49         1    98.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Controller_top/DUT/assign_inst
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Elevator_Assign.sv
+------------------------------------IF Branch------------------------------------
+    90                                    100306     Count coming in to IF
+    90              1                        624     
+    105             1                      99682     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    155                                  1263900     Count coming in to IF
+    155             1                     631950     
+    159             1                     631950     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    164                                  1263900     Count coming in to IF
+    164             1                    1017422     
+                                          246478     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    167                                  1017422     Count coming in to IF
+    167             1                     593100     
+    171             1                     424322     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    177                                  1017422     Count coming in to IF
+    177             1                     590550     
+    181             1                     426872     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    191                                  1017422     Count coming in to IF
+    191             1                    1001128     
+                                           16294     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    194                                  1001128     Count coming in to IF
+    194             1                     504174     
+    201             1                     496954     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    196                                   504174     Count coming in to IF
+    196             1                       1213     
+                                          502961     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    203                                   496954     Count coming in to IF
+    203             1                       1394     
+                                          495560     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    211                                  1017422     Count coming in to IF
+    211             1                    1000846     
+                                           16576     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    214                                  1000846     Count coming in to IF
+    214             1                     504034     
+    221             1                     496812     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    216                                   504034     Count coming in to IF
+    216             1                       1286     
+                                          502748     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    223                                   496812     Count coming in to IF
+    223             1                       1346     
+                                          495466     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    237                                  1017422     Count coming in to IF
+    237             1                          2     
+    245             1                    ***0***     
+    253             1                       3863     
+    284             1                    1013557     
+Branch totals: 3 hits of 4 branches = 75.00%
+
+------------------------------------IF Branch------------------------------------
+    255                                     3863     Count coming in to IF
+    255             1                        608     
+    269             1                        204     
+    275             1                        360     
+                                            2691     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    259                                      608     Count coming in to IF
+    259             1                        389     
+    263             1                        219     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    286                                  1013557     Count coming in to IF
+    286             1                         18     
+    300             1                       2589     
+    306             1                       2613     
+                                         1008337     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    290                                       18     Count coming in to IF
+    290             1                         11     
+    294             1                          7     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    315                                  1017422     Count coming in to IF
+    315             1                       6394     
+                                         1011028     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    317                                     6394     Count coming in to IF
+    317             1                       3463     
+    332             1                       2931     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    321                                     3463     Count coming in to IF
+    321             1                       1711     
+    326             1                       1752     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    336                                     2931     Count coming in to IF
+    336             1                       1484     
+    341             1                       1447     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      32        29         3    90.62%
+
+================================Condition Details================================
+
+Condition Coverage for instance /Controller_top/DUT/assign_inst --
+
+  File Elevator_Assign.sv
+----------------Focused Condition View-------------------
+Line       155 Item    1  (direction == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       167 Item    1  (elevator1_current_floor >= floor_index)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       177 Item    1  (elevator2_current_floor >= floor_index)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       191 Item    1  (e1_is_free ~| e1_received_call)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       194 Item    1  (direction == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       196 Item    1  (e1_moving_up && (floor_index >= elevator1_current_floor))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       203 Item    1  (e1_moving_down && (floor_index <= elevator1_current_floor))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       211 Item    1  (e2_is_free ~| e2_received_call)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       214 Item    1  (direction == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       216 Item    1  (e2_moving_up && (floor_index >= elevator2_current_floor))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       223 Item    1  (e2_moving_down && (floor_index <= elevator2_current_floor))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       237 Item    1  ((e1_is_free && ~e2_is_free) && ~e1_received_call)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       245 Item    1  ((~e1_is_free && e2_is_free) && ~e2_received_call)
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+        Input Term   Covered  Reason for no coverage   Hint
+       -----------  --------  -----------------------  --------------
+        e1_is_free         N  '_0' not hit             Hit '_0'
+        e2_is_free         N  '_1' not hit             Hit '_1'
+  e2_received_call         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  e1_is_free_0          (~e2_received_call && e2_is_free)
+  Row   2:          1  e1_is_free_1          -                             
+  Row   3:          1  e2_is_free_0          ~e1_is_free                   
+  Row   4:    ***0***  e2_is_free_1          (~e2_received_call && ~e1_is_free)
+  Row   5:    ***0***  e2_received_call_0    (~e1_is_free && e2_is_free)   
+  Row   6:    ***0***  e2_received_call_1    (~e1_is_free && e2_is_free)   
+
+----------------Focused Condition View-------------------
+Line       253 Item    1  (e1_is_free && e2_is_free)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       255 Item    1  (e1_received_call ~| e2_received_call)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       259 Item    1  (e1_distance <= e2_distance)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       286 Item    1  (e1_can_serve_call && e2_can_serve_call)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       290 Item    1  (e1_distance <= e2_distance)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       317 Item    1  (direction == 0)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+
+
+Directive Coverage:
+    Directives                      10        10         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/Controller_top/DUT/assign_inst/no_duplicate_up_assignment_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(361)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/no_duplicate_down_assignment_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(370)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/e1_no_invalid_up_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(379)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/e2_no_invalid_up_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(388)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/e1_no_invalid_down_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(397)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/e2_no_invalid_down_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(406)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/only_e1_free_gets_call_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(416)
+                                                                                 1 Covered   
+/Controller_top/DUT/assign_inst/busy_e1_can_serve_call_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(426)
+                                                                                 8 Covered   
+/Controller_top/DUT/assign_inst/busy_e2_can_serve_call_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(435)
+                                                                                10 Covered   
+/Controller_top/DUT/assign_inst/equal_distance_e1_priority_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(445)
+                                                                                19 Covered   
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /Controller_top/DUT/assign_inst --
+
+  File Elevator_Assign.sv
+----------------Focused Expression View-----------------
+Line       84 Item    1  ((e1_empty && ~|e1_up_assign) && ~|e1_down_assign)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       85 Item    1  ((e2_empty && ~|e2_up_assign) && ~|e2_down_assign)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      86        84         2    97.67%
+
+================================Statement Details================================
+
+Statement Coverage for instance /Controller_top/DUT/assign_inst --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Elevator_Assign.sv
+    76              1                     179432     
+    78              1                     179432     
+    79              1                     179309     
+    84              1                       2383     
+    85              1                       2372     
+    88              1                     100306     
+    92              1                        624     
+    93              1                        624     
+    95              1                        624     
+    96              1                        624     
+    98              1                        624     
+    99              1                        624     
+    101             1                        624     
+    102             1                        624     
+    107             1                      99682     
+    108             1                      99682     
+    110             1                      99682     
+    111             1                      99682     
+    113             1                      99682     
+    114             1                      99682     
+    116             1                      99682     
+    117             1                      99682     
+    122             1                     105325     
+    125             1                     105325     
+    126             1                     105325     
+    128             1                     105325     
+    129             1                     105325     
+    131             1                     105325     
+    132             1                     105325     
+    134             1                     105325     
+    135             1                     105325     
+    137             1                     105325     
+    138             1                     105325     
+    140             1                     105325     
+    141             1                     105325     
+    142             1                     105325     
+    144             1                     105325     
+    145             1                     105325     
+    147             1                     105325     
+    148             1                     105325     
+    151             1                     105325     
+    151             2                     210650     
+    153             1                     210650     
+    153             2                    1263900     
+    157             1                     631950     
+    161             1                     631950     
+    169             1                     593100     
+    173             1                     424322     
+    179             1                     590550     
+    183             1                     426872     
+    188             1                    1017422     
+    189             1                    1017422     
+    198             1                       1213     
+    205             1                       1394     
+    218             1                       1286     
+    225             1                       1346     
+    231             1                    1017422     
+    232             1                    1017422     
+    239             1                          2     
+    240             1                          2     
+    247             1                    ***0***     
+    248             1                    ***0***     
+    257             1                        608     
+    261             1                        389     
+    265             1                        219     
+    271             1                        204     
+    272             1                        204     
+    277             1                        360     
+    278             1                        360     
+    288             1                         18     
+    292             1                         11     
+    296             1                          7     
+    302             1                       2589     
+    303             1                       2589     
+    308             1                       2613     
+    309             1                       2613     
+    319             1                       3463     
+    323             1                       1711     
+    324             1                       1711     
+    328             1                       1752     
+    329             1                       1752     
+    334             1                       2931     
+    338             1                       1484     
+    339             1                       1484     
+    343             1                       1447     
+    344             1                       1447     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        646       250       396    38.69%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Controller_top/DUT/assign_inst --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                          current_down_requests[0]           0           0        0.00 
+                            current_up_requests[5]           0           0        0.00 
+                                   direction[31-0]           0           0        0.00 
+                                      down_call[0]           0           0        0.00 
+                                 e1_distance[31-3]           0           0        0.00 
+                                 e1_down_assign[0]           0           0        0.00 
+                                   e1_up_assign[5]           0           0        0.00 
+                                 e2_distance[31-3]           0           0        0.00 
+                                 e2_down_assign[0]           0           0        0.00 
+                                   e2_up_assign[5]           0           0        0.00 
+                     elevator1_current_floor[31-3]           0           0        0.00 
+                     elevator2_current_floor[31-3]           0           0        0.00 
+                                 floor_index[31-0]           0           0        0.00 
+                            next_e1_down_assign[0]           0           0        0.00 
+                              next_e1_up_assign[5]           0           0        0.00 
+                            next_e2_down_assign[0]           0           0        0.00 
+                              next_e2_up_assign[5]           0           0        0.00 
+                        next_waiting_down_calls[0]           0           0        0.00 
+                          next_waiting_up_calls[5]           0           0        0.00 
+                             previous_down_call[0]           0           0        0.00 
+                               previous_up_call[5]           0           0        0.00 
+                                        up_call[5]           0           0        0.00 
+                             waiting_down_calls[0]           0           0        0.00 
+                               waiting_up_calls[5]           0           0        0.00 
+
+Total Node Count     =        323 
+Toggled Node Count   =        125 
+Untoggled Node Count =        198 
+
+Toggle Coverage      =      38.69% (250 of 646 bins)
+
+=================================================================================
+=== Instance: /Controller_top/DUT/Elevator_1
+=== Design Unit: work.Single_Elevator_Controller
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      16        16         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/Controller_top/DUT/Elevator_1/no_simultaneous_movement_assert
+                     Single_Elevator_Controller.sv(406)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/up_consistency_assert
+                     Single_Elevator_Controller.sv(414)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/down_consistency_assert
+                     Single_Elevator_Controller.sv(422)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/moving_not_stopped_assert
+                     Single_Elevator_Controller.sv(430)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/stopped_no_movement_assert
+                     Single_Elevator_Controller.sv(438)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/doors_open_stops_assert
+                     Single_Elevator_Controller.sv(447)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/doors_open_no_up_assert
+                     Single_Elevator_Controller.sv(456)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/doors_open_no_down_assert
+                     Single_Elevator_Controller.sv(465)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/stop_assert
+                     Single_Elevator_Controller.sv(475)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/pending_up_update_assert
+                     Single_Elevator_Controller.sv(485)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/pending_down_update_assert
+                     Single_Elevator_Controller.sv(495)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/pending_internal_update_assert
+                     Single_Elevator_Controller.sv(505)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/empty_correct_assert
+                     Single_Elevator_Controller.sv(514)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/idle_to_door_open_assert
+                     Single_Elevator_Controller.sv(522)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/MOVE_UP_to_door_open_assert
+                     Single_Elevator_Controller.sv(531)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/MOVE_DOWN_to_door_open_assert
+                     Single_Elevator_Controller.sv(539)
+                                                        0          1
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        64        60         4    93.75%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Controller_top/DUT/Elevator_1
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Single_Elevator_Controller.sv
+------------------------------------IF Branch------------------------------------
+    65                                    678588     Count coming in to IF
+    65              1                     281796     
+    67              1                     283689     
+    69              1                     113103     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    95                                    109287     Count coming in to IF
+    95              1                      19449     
+                                           89838     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    99                                     19449     Count coming in to CASE
+    101             1                        122     
+    107             1                       4625     
+    111             1                       4231     
+    115             1                      10471     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    126                                    98927     Count coming in to IF
+    126             1                        624     
+    133             1                      98303     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    140                                    98303     Count coming in to IF
+    140             1                      45478     
+    142             1                      41953     
+                                           10872     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    158                                    27993     Count coming in to IF
+    158             1                        624     
+    162             1                      27369     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    180                                    52743     Count coming in to IF
+    180             1                      14221     
+    183             1                      14547     
+    186             1                      23660     
+                                             315     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    197                                   105077     Count coming in to CASE
+    199             1                       1628     
+    204             1                      44153     
+    209             1                      40689     
+    214             1                      18606     
+    218             1                          1     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    227                                    90731     Count coming in to CASE
+    228             1                       1540     
+    249             1                      34882     
+    269             1                      31334     
+    288             1                      22973     
+    316             1                          2     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    230                                     1540     Count coming in to IF
+    230             1                        203     
+    233             1                        816     
+    236             1                        237     
+    245             1                        284     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    238                                      237     Count coming in to IF
+    238             1                        152     
+    242             1                         85     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    251                                    34882     Count coming in to IF
+    251             1                       6980     
+    254             1                      26923     
+    258             1                        918     
+    262             1                         61     
+    265             1                    ***0***     
+Branch totals: 4 hits of 5 branches = 80.00%
+
+------------------------------------IF Branch------------------------------------
+    271                                    31334     Count coming in to IF
+    271             1                       5391     
+    274             1                      24918     
+    278             1                        970     
+    281             1                         55     
+    285             1                    ***0***     
+Branch totals: 4 hits of 5 branches = 80.00%
+
+------------------------------------IF Branch------------------------------------
+    290                                    22973     Count coming in to IF
+    290             1                      10540     
+    293             1                      12433     
+    312             1                    ***0***     
+Branch totals: 2 hits of 3 branches = 66.66%
+
+------------------------------------IF Branch------------------------------------
+    295                                    12433     Count coming in to IF
+    295             1                       2856     
+    298             1                       2342     
+    301             1                       7235     
+    308             1                    ***0***     
+Branch totals: 3 hits of 4 branches = 75.00%
+
+------------------------------------IF Branch------------------------------------
+    303                                     7235     Count coming in to IF
+    303             1                       4060     
+    305             1                       3175     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    326                                    38705     Count coming in to CASE
+    328             1                        877     
+    338             1                      10435     
+    356             1                       9542     
+    375             1                      17850     
+    385             1                          1     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    342                                    10435     Count coming in to IF
+    342             1                        812     
+    348             1                       9623     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    360                                     9542     Count coming in to IF
+    360             1                        723     
+    366             1                       8819     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      26        19         7    73.07%
+
+================================Condition Details================================
+
+Condition Coverage for instance /Controller_top/DUT/Elevator_1 --
+
+  File Single_Elevator_Controller.sv
+----------------Focused Condition View-------------------
+Line       65 Item    1  (i > Elevators_Location)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       67 Item    1  (i < Elevators_Location)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       140 Item    1  (current_state == 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       142 Item    1  (current_state == 2)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       180 Item    1  (up_ahead && ~down_ahead)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       183 Item    1  (~up_ahead && down_ahead)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       186 Item    1  (up_ahead && down_ahead)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    up_ahead         Y
+  down_ahead         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  up_ahead_0            -                             
+  Row   2:          1  up_ahead_1            down_ahead                    
+  Row   3:    ***0***  down_ahead_0          up_ahead                      
+  Row   4:          1  down_ahead_1          up_ahead                      
+
+----------------Focused Condition View-------------------
+Line       236 Item    1  ((|all_internal || |all_up) || |all_down)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       293 Item    1  ((|all_internal || |all_up) || |all_down)
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  |all_internal         N  '_0' not hit             Hit '_0'
+        |all_up         N  No hits                  Hit '_0' and '_1'
+      |all_down         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  |all_internal_0       (~|all_down && ~|all_up)      
+  Row   2:          1  |all_internal_1       -                             
+  Row   3:    ***0***  |all_up_0             (~|all_down && ~|all_internal)
+  Row   4:    ***0***  |all_up_1             ~|all_internal                
+  Row   5:    ***0***  |all_down_0           ~(|all_internal || |all_up)   
+  Row   6:    ***0***  |all_down_1           ~(|all_internal || |all_up)   
+
+----------------Focused Condition View-------------------
+Line       295 Item    1  (up_ahead && ~down_ahead)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       298 Item    1  (~up_ahead && down_ahead)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    up_ahead         Y
+  down_ahead         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  up_ahead_0            down_ahead                    
+  Row   2:          1  up_ahead_1            -                             
+  Row   3:    ***0***  down_ahead_0          ~up_ahead                     
+  Row   4:          1  down_ahead_1          ~up_ahead                     
+
+----------------Focused Condition View-------------------
+Line       301 Item    1  (up_ahead && down_ahead)
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    up_ahead         N  '_0' not hit             Hit '_0'
+  down_ahead         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  up_ahead_0            -                             
+  Row   2:          1  up_ahead_1            down_ahead                    
+  Row   3:    ***0***  down_ahead_0          up_ahead                      
+  Row   4:          1  down_ahead_1          up_ahead                      
+
+----------------Focused Condition View-------------------
+Line       342 Item    1  (doors_status ~| service_here)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       360 Item    1  (doors_status ~| service_here)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+
+Directive Coverage:
+    Directives                      16        16         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/Controller_top/DUT/Elevator_1/no_simultaneous_movement_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(407)
+                                                                              100001 Covered   
+/Controller_top/DUT/Elevator_1/up_consistency_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(415)
+                                                                               386 Covered   
+/Controller_top/DUT/Elevator_1/down_consistency_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(423)
+                                                                               388 Covered   
+/Controller_top/DUT/Elevator_1/moving_not_stopped_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(431)
+                                                                               774 Covered   
+/Controller_top/DUT/Elevator_1/stopped_no_movement_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(439)
+                                                                              99227 Covered   
+/Controller_top/DUT/Elevator_1/doors_open_stops_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(448)
+                                                                              9945 Covered   
+/Controller_top/DUT/Elevator_1/doors_open_no_up_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(457)
+                                                                              9945 Covered   
+/Controller_top/DUT/Elevator_1/doors_open_no_down_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(466)
+                                                                              9945 Covered   
+/Controller_top/DUT/Elevator_1/stop_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(476)
+                                                                              11191 Covered   
+/Controller_top/DUT/Elevator_1/pending_up_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(486)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_1/pending_down_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(496)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_1/pending_internal_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(506)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_1/empty_correct_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(515)
+                                                                              100001 Covered   
+/Controller_top/DUT/Elevator_1/idle_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(523)
+                                                                               124 Covered   
+/Controller_top/DUT/Elevator_1/MOVE_UP_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(532)
+                                                                              4611 Covered   
+/Controller_top/DUT/Elevator_1/MOVE_DOWN_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(540)
+                                                                              4222 Covered   
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     10         8         2    80.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /Controller_top/DUT/Elevator_1 --
+
+  File Single_Elevator_Controller.sv
+----------------Focused Expression View-----------------
+Line       151 Item    1  ((|pending_up || |pending_down) ~| |pending_internal)
+Expression totals: 1 of 3 input terms covered = 33.33%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+        |pending_up         N  '_1' not hit             Hit '_1'
+      |pending_down         N  '_1' not hit             Hit '_1'
+  |pending_internal         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  |pending_up_0         (~|pending_internal && ~|pending_down)
+  Row   2:    ***0***  |pending_up_1         ~|pending_internal            
+  Row   3:          1  |pending_down_0       (~|pending_internal && ~|pending_up)
+  Row   4:    ***0***  |pending_down_1       (~|pending_internal && ~|pending_up)
+  Row   5:          1  |pending_internal_0   ~(|pending_up || |pending_down)
+  Row   6:          1  |pending_internal_1   ~(|pending_up || |pending_down)
+
+----------------Focused Expression View-----------------
+Line       201 Item    1  ((internal_here || up_here) || down_here)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       206 Item    1  (internal_here || up_here)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       211 Item    1  (internal_here || down_here)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       4         4         0   100.00%
+    FSM Transitions                 12        12         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /Controller_top/DUT/Elevator_1 --
+
+FSM_ID: current_state
+    Current State Object : current_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+ 228                IDLE                   0
+ 269           MOVE_DOWN                   2
+ 249             MOVE_UP                   1
+ 288           DOOR_OPEN                   3
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                 739          
+               MOVE_DOWN                8362          
+                 MOVE_UP                9082          
+               DOOR_OPEN                9810          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+ 243                   0                  69          IDLE -> MOVE_DOWN             
+ 240                   1                 145          IDLE -> MOVE_UP               
+ 231                   2                  95          IDLE -> DOOR_OPEN             
+ 286                   3                 144          MOVE_DOWN -> IDLE             
+ 283                   4                  55          MOVE_DOWN -> MOVE_UP          
+ 272                   5                4222          MOVE_DOWN -> DOOR_OPEN          
+ 266                   6                 132          MOVE_UP -> IDLE               
+ 263                   7                  60          MOVE_UP -> MOVE_DOWN          
+ 252                   8                4611          MOVE_UP -> DOOR_OPEN          
+ 313                   9                  32          DOOR_OPEN -> IDLE             
+ 306                  10                4292          DOOR_OPEN -> MOVE_DOWN          
+ 304                  11                4604          DOOR_OPEN -> MOVE_UP          
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   4         4         0   100.00%
+        FSM Transitions             12        12         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     111       107         4    96.39%
+
+================================Statement Details================================
+
+Statement Coverage for instance /Controller_top/DUT/Elevator_1 --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Single_Elevator_Controller.sv
+    53              1                     113098     
+    56              1                     113098     
+    57              1                     113098     
+    58              1                     113098     
+    60              1                     113098     
+    61              1                     113098     
+    63              1                     113098     
+    63              2                     678588     
+    66              1                     281796     
+    68              1                     283689     
+    71              1                     113103     
+    72              1                     113103     
+    77              1                     113098     
+    78              1                     113098     
+    88              1                     109287     
+    91              1                     109287     
+    92              1                     109287     
+    93              1                     109287     
+    97              1                      19449     
+    103             1                        122     
+    104             1                        122     
+    108             1                       4625     
+    112             1                       4231     
+    116             1                      10471     
+    117             1                      10471     
+    124             1                      98927     
+    128             1                        624     
+    129             1                        624     
+    130             1                        624     
+    131             1                        624     
+    135             1                      98303     
+    136             1                      98303     
+    137             1                      98303     
+    141             1                      45478     
+    143             1                      41953     
+    151             1                      12831     
+    156             1                      27993     
+    160             1                        624     
+    164             1                      27369     
+    176             1                      52743     
+    178             1                      52743     
+    181             1                      14221     
+    184             1                      14547     
+    187             1                      23660     
+    191             1                     105077     
+    193             1                     105077     
+    194             1                     105077     
+    195             1                     105077     
+    201             1                       1628     
+    206             1                      44153     
+    211             1                      40689     
+    216             1                      18606     
+    218             1                          1     
+    225             1                      90731     
+    231             1                        203     
+    234             1                        816     
+    240             1                        152     
+    243             1                         85     
+    246             1                        284     
+    252             1                       6980     
+    256             1                      26923     
+    260             1                        918     
+    263             1                         61     
+    266             1                    ***0***     
+    272             1                       5391     
+    276             1                      24918     
+    279             1                        970     
+    283             1                         55     
+    286             1                    ***0***     
+    291             1                      10540     
+    296             1                       2856     
+    299             1                       2342     
+    304             1                       4060     
+    306             1                       3175     
+    309             1                    ***0***     
+    313             1                    ***0***     
+    316             1                          2     
+    323             1                      38705     
+    331             1                        877     
+    332             1                        877     
+    333             1                        877     
+    334             1                        877     
+    335             1                        877     
+    341             1                      10435     
+    343             1                        812     
+    344             1                        812     
+    345             1                        812     
+    346             1                        812     
+    349             1                       9623     
+    350             1                       9623     
+    351             1                       9623     
+    352             1                       9623     
+    359             1                       9542     
+    361             1                        723     
+    362             1                        723     
+    363             1                        723     
+    364             1                        723     
+    367             1                       8819     
+    368             1                       8819     
+    369             1                       8819     
+    370             1                       8819     
+    378             1                      17850     
+    379             1                      17850     
+    380             1                      17850     
+    381             1                      17850     
+    382             1                      17850     
+    388             1                          1     
+    389             1                          1     
+    390             1                          1     
+    391             1                          1     
+    392             1                          1     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        280       196        84    70.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Controller_top/DUT/Elevator_1 --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                  above_current[0]           0           0        0.00 
+                                       all_down[0]           0           0        0.00 
+                                         all_up[5]           0           0        0.00 
+                            assigned_down_calls[0]           0           0        0.00 
+                              assigned_up_calls[5]           0           0        0.00 
+                                  below_current[5]           0           0        0.00 
+                                           i[31-0]           0           0        0.00 
+                                   pending_down[0]           0           0        0.00 
+                                     pending_up[5]           0           0        0.00 
+                                    served_down[0]           0           0        0.00 
+                                      served_up[5]           0           0        0.00 
+
+Total Node Count     =        140 
+Toggled Node Count   =         98 
+Untoggled Node Count =         42 
+
+Toggle Coverage      =      70.00% (196 of 280 bins)
+
+=================================================================================
+=== Instance: /Controller_top/DUT/Elevator_2
+=== Design Unit: work.Single_Elevator_Controller
+=================================================================================
+
+Assertion Coverage:
+    Assertions                      16        16         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/Controller_top/DUT/Elevator_2/no_simultaneous_movement_assert
+                     Single_Elevator_Controller.sv(406)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/up_consistency_assert
+                     Single_Elevator_Controller.sv(414)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/down_consistency_assert
+                     Single_Elevator_Controller.sv(422)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/moving_not_stopped_assert
+                     Single_Elevator_Controller.sv(430)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/stopped_no_movement_assert
+                     Single_Elevator_Controller.sv(438)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/doors_open_stops_assert
+                     Single_Elevator_Controller.sv(447)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/doors_open_no_up_assert
+                     Single_Elevator_Controller.sv(456)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/doors_open_no_down_assert
+                     Single_Elevator_Controller.sv(465)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/stop_assert
+                     Single_Elevator_Controller.sv(475)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/pending_up_update_assert
+                     Single_Elevator_Controller.sv(485)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/pending_down_update_assert
+                     Single_Elevator_Controller.sv(495)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/pending_internal_update_assert
+                     Single_Elevator_Controller.sv(505)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/empty_correct_assert
+                     Single_Elevator_Controller.sv(514)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/idle_to_door_open_assert
+                     Single_Elevator_Controller.sv(522)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/MOVE_UP_to_door_open_assert
+                     Single_Elevator_Controller.sv(531)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/MOVE_DOWN_to_door_open_assert
+                     Single_Elevator_Controller.sv(539)
+                                                        0          1
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        64        60         4    93.75%
+
+================================Branch Details================================
+
+Branch Coverage for instance /Controller_top/DUT/Elevator_2
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Single_Elevator_Controller.sv
+------------------------------------IF Branch------------------------------------
+    65                                    680628     Count coming in to IF
+    65              1                     283918     
+    67              1                     283267     
+    69              1                     113443     
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    95                                    109334     Count coming in to IF
+    95              1                      19453     
+                                           89881     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    99                                     19453     Count coming in to CASE
+    101             1                        142     
+    107             1                       4631     
+    111             1                       4262     
+    115             1                      10418     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    126                                    98982     Count coming in to IF
+    126             1                        624     
+    133             1                      98358     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    140                                    98358     Count coming in to IF
+    140             1                      45544     
+    142             1                      41849     
+                                           10965     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    158                                    28085     Count coming in to IF
+    158             1                        624     
+    162             1                      27461     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    180                                    52361     Count coming in to IF
+    180             1                      14360     
+    183             1                      14232     
+    186             1                      23454     
+                                             315     All False Count
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    197                                   105116     Count coming in to CASE
+    199             1                       1708     
+    204             1                      44277     
+    209             1                      40486     
+    214             1                      18644     
+    218             1                          1     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    227                                    90647     Count coming in to CASE
+    228             1                       1628     
+    249             1                      35048     
+    269             1                      31039     
+    288             1                      22930     
+    316             1                          2     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    230                                     1628     Count coming in to IF
+    230             1                        236     
+    233             1                        880     
+    236             1                        232     
+    245             1                        280     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    238                                      232     Count coming in to IF
+    238             1                        152     
+    242             1                         80     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    251                                    35048     Count coming in to IF
+    251             1                       7024     
+    254             1                      27021     
+    258             1                        953     
+    262             1                         50     
+    265             1                    ***0***     
+Branch totals: 4 hits of 5 branches = 80.00%
+
+------------------------------------IF Branch------------------------------------
+    271                                    31039     Count coming in to IF
+    271             1                       5451     
+    274             1                      24619     
+    278             1                        922     
+    281             1                         47     
+    285             1                    ***0***     
+Branch totals: 4 hits of 5 branches = 80.00%
+
+------------------------------------IF Branch------------------------------------
+    290                                    22930     Count coming in to IF
+    290             1                      10517     
+    293             1                      12413     
+    312             1                    ***0***     
+Branch totals: 2 hits of 3 branches = 66.66%
+
+------------------------------------IF Branch------------------------------------
+    295                                    12413     Count coming in to IF
+    295             1                       2732     
+    298             1                       2312     
+    301             1                       7369     
+    308             1                    ***0***     
+Branch totals: 3 hits of 4 branches = 75.00%
+
+------------------------------------IF Branch------------------------------------
+    303                                     7369     Count coming in to IF
+    303             1                       4142     
+    305             1                       3227     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    326                                    38893     Count coming in to CASE
+    328             1                        920     
+    338             1                      10500     
+    356             1                       9537     
+    375             1                      17935     
+    385             1                          1     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    342                                    10500     Count coming in to IF
+    342             1                        832     
+    348             1                       9668     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    360                                     9537     Count coming in to IF
+    360             1                        682     
+    366             1                       8855     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      26        19         7    73.07%
+
+================================Condition Details================================
+
+Condition Coverage for instance /Controller_top/DUT/Elevator_2 --
+
+  File Single_Elevator_Controller.sv
+----------------Focused Condition View-------------------
+Line       65 Item    1  (i > Elevators_Location)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       67 Item    1  (i < Elevators_Location)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       140 Item    1  (current_state == 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       142 Item    1  (current_state == 2)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       180 Item    1  (up_ahead && ~down_ahead)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       183 Item    1  (~up_ahead && down_ahead)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       186 Item    1  (up_ahead && down_ahead)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    up_ahead         Y
+  down_ahead         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  up_ahead_0            -                             
+  Row   2:          1  up_ahead_1            down_ahead                    
+  Row   3:    ***0***  down_ahead_0          up_ahead                      
+  Row   4:          1  down_ahead_1          up_ahead                      
+
+----------------Focused Condition View-------------------
+Line       236 Item    1  ((|all_internal || |all_up) || |all_down)
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       293 Item    1  ((|all_internal || |all_up) || |all_down)
+Condition totals: 0 of 3 input terms covered = 0.00%
+
+     Input Term   Covered  Reason for no coverage   Hint
+    -----------  --------  -----------------------  --------------
+  |all_internal         N  '_0' not hit             Hit '_0'
+        |all_up         N  No hits                  Hit '_0' and '_1'
+      |all_down         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  |all_internal_0       (~|all_down && ~|all_up)      
+  Row   2:          1  |all_internal_1       -                             
+  Row   3:    ***0***  |all_up_0             (~|all_down && ~|all_internal)
+  Row   4:    ***0***  |all_up_1             ~|all_internal                
+  Row   5:    ***0***  |all_down_0           ~(|all_internal || |all_up)   
+  Row   6:    ***0***  |all_down_1           ~(|all_internal || |all_up)   
+
+----------------Focused Condition View-------------------
+Line       295 Item    1  (up_ahead && ~down_ahead)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       298 Item    1  (~up_ahead && down_ahead)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    up_ahead         Y
+  down_ahead         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  up_ahead_0            down_ahead                    
+  Row   2:          1  up_ahead_1            -                             
+  Row   3:    ***0***  down_ahead_0          ~up_ahead                     
+  Row   4:          1  down_ahead_1          ~up_ahead                     
+
+----------------Focused Condition View-------------------
+Line       301 Item    1  (up_ahead && down_ahead)
+Condition totals: 0 of 2 input terms covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+    up_ahead         N  '_0' not hit             Hit '_0'
+  down_ahead         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  up_ahead_0            -                             
+  Row   2:          1  up_ahead_1            down_ahead                    
+  Row   3:    ***0***  down_ahead_0          up_ahead                      
+  Row   4:          1  down_ahead_1          up_ahead                      
+
+----------------Focused Condition View-------------------
+Line       342 Item    1  (doors_status ~| service_here)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       360 Item    1  (doors_status ~| service_here)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+
+Directive Coverage:
+    Directives                      16        16         0   100.00%
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/Controller_top/DUT/Elevator_2/no_simultaneous_movement_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(407)
+                                                                              100001 Covered   
+/Controller_top/DUT/Elevator_2/up_consistency_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(415)
+                                                                               395 Covered   
+/Controller_top/DUT/Elevator_2/down_consistency_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(423)
+                                                                               376 Covered   
+/Controller_top/DUT/Elevator_2/moving_not_stopped_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(431)
+                                                                               771 Covered   
+/Controller_top/DUT/Elevator_2/stopped_no_movement_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(439)
+                                                                              99230 Covered   
+/Controller_top/DUT/Elevator_2/doors_open_stops_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(448)
+                                                                              9958 Covered   
+/Controller_top/DUT/Elevator_2/doors_open_no_up_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(457)
+                                                                              9958 Covered   
+/Controller_top/DUT/Elevator_2/doors_open_no_down_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(466)
+                                                                              9958 Covered   
+/Controller_top/DUT/Elevator_2/stop_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(476)
+                                                                              11286 Covered   
+/Controller_top/DUT/Elevator_2/pending_up_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(486)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_2/pending_down_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(496)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_2/pending_internal_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(506)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_2/empty_correct_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(515)
+                                                                              100001 Covered   
+/Controller_top/DUT/Elevator_2/idle_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(523)
+                                                                               143 Covered   
+/Controller_top/DUT/Elevator_2/MOVE_UP_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(532)
+                                                                              4614 Covered   
+/Controller_top/DUT/Elevator_2/MOVE_DOWN_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(540)
+                                                                              4247 Covered   
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     10         8         2    80.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /Controller_top/DUT/Elevator_2 --
+
+  File Single_Elevator_Controller.sv
+----------------Focused Expression View-----------------
+Line       151 Item    1  ((|pending_up || |pending_down) ~| |pending_internal)
+Expression totals: 1 of 3 input terms covered = 33.33%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+        |pending_up         N  '_1' not hit             Hit '_1'
+      |pending_down         N  '_1' not hit             Hit '_1'
+  |pending_internal         Y
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  |pending_up_0         (~|pending_internal && ~|pending_down)
+  Row   2:    ***0***  |pending_up_1         ~|pending_internal            
+  Row   3:          1  |pending_down_0       (~|pending_internal && ~|pending_up)
+  Row   4:    ***0***  |pending_down_1       (~|pending_internal && ~|pending_up)
+  Row   5:          1  |pending_internal_0   ~(|pending_up || |pending_down)
+  Row   6:          1  |pending_internal_1   ~(|pending_up || |pending_down)
+
+----------------Focused Expression View-----------------
+Line       201 Item    1  ((internal_here || up_here) || down_here)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       206 Item    1  (internal_here || up_here)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       211 Item    1  (internal_here || down_here)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       4         4         0   100.00%
+    FSM Transitions                 12        12         0   100.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /Controller_top/DUT/Elevator_2 --
+
+FSM_ID: current_state
+    Current State Object : current_state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+ 228                IDLE                   0
+ 269           MOVE_DOWN                   2
+ 249             MOVE_UP                   1
+ 288           DOOR_OPEN                   3
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                 765          
+               MOVE_DOWN                8361          
+                 MOVE_UP                9114          
+               DOOR_OPEN                9845          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+ 243                   0                  61          IDLE -> MOVE_DOWN             
+ 240                   1                 142          IDLE -> MOVE_UP               
+ 231                   2                 108          IDLE -> DOOR_OPEN             
+ 286                   3                 126          MOVE_DOWN -> IDLE             
+ 283                   4                  47          MOVE_DOWN -> MOVE_UP          
+ 272                   5                4247          MOVE_DOWN -> DOOR_OPEN          
+ 266                   6                 155          MOVE_UP -> IDLE               
+ 263                   7                  50          MOVE_UP -> MOVE_DOWN          
+ 252                   8                4614          MOVE_UP -> DOOR_OPEN          
+ 313                   9                  29          DOOR_OPEN -> IDLE             
+ 306                  10                4309          DOOR_OPEN -> MOVE_DOWN          
+ 304                  11                4631          DOOR_OPEN -> MOVE_UP          
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   4         4         0   100.00%
+        FSM Transitions             12        12         0   100.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                     111       107         4    96.39%
+
+================================Statement Details================================
+
+Statement Coverage for instance /Controller_top/DUT/Elevator_2 --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Single_Elevator_Controller.sv
+    53              1                     113438     
+    56              1                     113438     
+    57              1                     113438     
+    58              1                     113438     
+    60              1                     113438     
+    61              1                     113438     
+    63              1                     113438     
+    63              2                     680628     
+    66              1                     283918     
+    68              1                     283267     
+    71              1                     113443     
+    72              1                     113443     
+    77              1                     113438     
+    78              1                     113438     
+    88              1                     109334     
+    91              1                     109334     
+    92              1                     109334     
+    93              1                     109334     
+    97              1                      19453     
+    103             1                        142     
+    104             1                        142     
+    108             1                       4631     
+    112             1                       4262     
+    116             1                      10418     
+    117             1                      10418     
+    124             1                      98982     
+    128             1                        624     
+    129             1                        624     
+    130             1                        624     
+    131             1                        624     
+    135             1                      98358     
+    136             1                      98358     
+    137             1                      98358     
+    141             1                      45544     
+    143             1                      41849     
+    151             1                      13170     
+    156             1                      28085     
+    160             1                        624     
+    164             1                      27461     
+    176             1                      52361     
+    178             1                      52361     
+    181             1                      14360     
+    184             1                      14232     
+    187             1                      23454     
+    191             1                     105116     
+    193             1                     105116     
+    194             1                     105116     
+    195             1                     105116     
+    201             1                       1708     
+    206             1                      44277     
+    211             1                      40486     
+    216             1                      18644     
+    218             1                          1     
+    225             1                      90647     
+    231             1                        236     
+    234             1                        880     
+    240             1                        152     
+    243             1                         80     
+    246             1                        280     
+    252             1                       7024     
+    256             1                      27021     
+    260             1                        953     
+    263             1                         50     
+    266             1                    ***0***     
+    272             1                       5451     
+    276             1                      24619     
+    279             1                        922     
+    283             1                         47     
+    286             1                    ***0***     
+    291             1                      10517     
+    296             1                       2732     
+    299             1                       2312     
+    304             1                       4142     
+    306             1                       3227     
+    309             1                    ***0***     
+    313             1                    ***0***     
+    316             1                          2     
+    323             1                      38893     
+    331             1                        920     
+    332             1                        920     
+    333             1                        920     
+    334             1                        920     
+    335             1                        920     
+    341             1                      10500     
+    343             1                        832     
+    344             1                        832     
+    345             1                        832     
+    346             1                        832     
+    349             1                       9668     
+    350             1                       9668     
+    351             1                       9668     
+    352             1                       9668     
+    359             1                       9537     
+    361             1                        682     
+    362             1                        682     
+    363             1                        682     
+    364             1                        682     
+    367             1                       8855     
+    368             1                       8855     
+    369             1                       8855     
+    370             1                       8855     
+    378             1                      17935     
+    379             1                      17935     
+    380             1                      17935     
+    381             1                      17935     
+    382             1                      17935     
+    388             1                          1     
+    389             1                          1     
+    390             1                          1     
+    391             1                          1     
+    392             1                          1     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        280       196        84    70.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Controller_top/DUT/Elevator_2 --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                  above_current[0]           0           0        0.00 
+                                       all_down[0]           0           0        0.00 
+                                         all_up[5]           0           0        0.00 
+                            assigned_down_calls[0]           0           0        0.00 
+                              assigned_up_calls[5]           0           0        0.00 
+                                  below_current[5]           0           0        0.00 
+                                           i[31-0]           0           0        0.00 
+                                   pending_down[0]           0           0        0.00 
+                                     pending_up[5]           0           0        0.00 
+                                    served_down[0]           0           0        0.00 
+                                      served_up[5]           0           0        0.00 
+
+Total Node Count     =        140 
+Toggled Node Count   =         98 
+Untoggled Node Count =         42 
+
+Toggle Coverage      =      70.00% (196 of 280 bins)
+
+=================================================================================
+=== Instance: /Controller_top/DUT
+=== Design Unit: work.Controller
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       7         7         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /Controller_top/DUT --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Controller.sv
+    16              1                     200005     
+    17              1                        625     
+    18              1                      89639     
+    19              1                      89577     
+    20              1                      99956     
+    21              1                      97227     
+    22              1                      32626     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        140       128        12    91.42%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Controller_top/DUT --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+                                      down_call[0]           0           0        0.00 
+                                 e1_down_assign[0]           0           0        0.00 
+                                   e1_up_assign[5]           0           0        0.00 
+                                 e2_down_assign[0]           0           0        0.00 
+                                   e2_up_assign[5]           0           0        0.00 
+                                        up_call[5]           0           0        0.00 
+
+Total Node Count     =         70 
+Toggled Node Count   =         64 
+Untoggled Node Count =          6 
+
+Toggle Coverage      =      91.42% (128 of 140 bins)
+
+=================================================================================
+=== Instance: /Controller_top/tb
+=== Design Unit: work.Elevator_Controller_TB
+=================================================================================
+
+Assertion Coverage:
+    Assertions                       1         1         0   100.00%
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/Controller_top/tb/#anonblk#96893746#25#4#/#ublk#96893746#26/immed__29
+                     C:/Users/ThinkPad/OneDrive - Faculty of Engineering Ain Shams University/Desktop/siemens/single elevator tb/Elevator_Controller_TB.sv(29)
+                                                        0          1
+
+=================================================================================
+=== Instance: /Controller_top
+=== Design Unit: work.Controller_top
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         4         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /Controller_top --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File Controller_top.sv
+    9               1                          1     
+    10              1                          1     
+    11              1                     200004     
+    11              2                     200003     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                          2         2         0   100.00%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /Controller_top --
+
+                                              Node      1H->0L      0L->1H  "Coverage"
+                                              ---------------------------------------
+
+Total Node Count     =          1 
+Toggled Node Count   =          1 
+Untoggled Node Count =          0 
+
+Toggle Coverage      =     100.00% (2 of 2 bins)
+
+=================================================================================
+=== Instance: /const_pck
+=== Design Unit: work.const_pck
+=================================================================================
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       7         7         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /const_pck --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File const_pck.sv
+    28              1                          4     
+    29              1                          4     
+    30              1                          4     
+    31              1                          4     
+    32              1                          4     
+    33              1                          4     
+    104             1                     100000     
+
+=================================================================================
+=== Instance: /cvg_pck
+=== Design Unit: work.cvg_pck
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses         15        na        na        na
+            Covergroup Bins         34        34         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /cvg_pck/Elevator_Coverage/Elevator_cvg         100.00%        100          -    Covered              
+    covered/total bins:                                    34         34          -                      
+    missing/total bins:                                     0         34          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rst_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset_active                                  626          1          -    Covered              
+        bin reset_inactive                             199375          1          -    Covered              
+    Coverpoint e1_door_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin door1_closed                               180111          1          -    Covered              
+        bin door1_open                                  19890          1          -    Covered              
+    Coverpoint e2_door_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin door2_closed                               180085          1          -    Covered              
+        bin door2_open                                  19916          1          -    Covered              
+    Coverpoint up_call_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_up_call                                  73341          1          -    Covered              
+        default bin one_or_more_up_calls               126660                     -    Occurred             
+    Coverpoint down_call_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_down_call                                73832          1          -    Covered              
+        default bin one_or_more_down_calls             126169                     -    Occurred             
+    Coverpoint e1_request_cp                          100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_request_elev1                             9971          1          -    Covered              
+        default bin one_or_more_requests_elev1         190030                     -    Occurred             
+    Coverpoint e2_request_cp                          100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_request                                   9980          1          -    Covered              
+        default bin one_or_more_requests               190021                     -    Occurred             
+    Coverpoint e1_location_cp                         100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin elev1_basement                              32968          1          -    Covered              
+        bin elev1_ground                                33508          1          -    Covered              
+        bin elev1_floor_1                               33182          1          -    Covered              
+        bin elev1_floor_2                               33105          1          -    Covered              
+        bin elev1_floor_3                               33520          1          -    Covered              
+        bin elev1_floor_4                               33718          1          -    Covered              
+    Coverpoint e2_location_cp                         100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin elev2_basement                              33347          1          -    Covered              
+        bin elev2_ground                                33405          1          -    Covered              
+        bin elev2_floor_1                               33262          1          -    Covered              
+        bin elev2_floor_2                               33513          1          -    Covered              
+        bin elev2_floor_3                               33400          1          -    Covered              
+        bin elev2_floor_4                               33074          1          -    Covered              
+    Coverpoint e1_up_cp                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_up1                                    199089          1          -    Covered              
+        bin high_up1                                      912          1          -    Covered              
+    Coverpoint e1_down_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_down1                                  198911          1          -    Covered              
+        bin high_down1                                   1090          1          -    Covered              
+    Coverpoint e1_stop_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_stop1                                    2002          1          -    Covered              
+        bin high_stop1                                 197999          1          -    Covered              
+    Coverpoint e2_up_cp                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_up2                                    199047          1          -    Covered              
+        bin high_up2                                      954          1          -    Covered              
+    Coverpoint e2_down_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_down2                                  198952          1          -    Covered              
+        bin high_down2                                   1049          1          -    Covered              
+    Coverpoint e2_stop_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_stop2                                    2003          1          -    Covered              
+        bin high_stop2                                 197998          1          -    Covered              
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       4         4         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /cvg_pck --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File cvg_pck.sv
+    6               1                          2     
+    104             1                          2     
+    109             1                     200001     
+    110             1                     200001     
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /cvg_pck/Elevator_Coverage/Elevator_cvg         100.00%        100          -    Covered              
+    covered/total bins:                                    34         34          -                      
+    missing/total bins:                                     0         34          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rst_cp                                 100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin reset_active                                  626          1          -    Covered              
+        bin reset_inactive                             199375          1          -    Covered              
+    Coverpoint e1_door_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin door1_closed                               180111          1          -    Covered              
+        bin door1_open                                  19890          1          -    Covered              
+    Coverpoint e2_door_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin door2_closed                               180085          1          -    Covered              
+        bin door2_open                                  19916          1          -    Covered              
+    Coverpoint up_call_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_up_call                                  73341          1          -    Covered              
+        default bin one_or_more_up_calls               126660                     -    Occurred             
+    Coverpoint down_call_cp                           100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_down_call                                73832          1          -    Covered              
+        default bin one_or_more_down_calls             126169                     -    Occurred             
+    Coverpoint e1_request_cp                          100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_request_elev1                             9971          1          -    Covered              
+        default bin one_or_more_requests_elev1         190030                     -    Occurred             
+    Coverpoint e2_request_cp                          100.00%        100          -    Covered              
+        covered/total bins:                                 1          1          -                      
+        missing/total bins:                                 0          1          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin no_request                                   9980          1          -    Covered              
+        default bin one_or_more_requests               190021                     -    Occurred             
+    Coverpoint e1_location_cp                         100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin elev1_basement                              32968          1          -    Covered              
+        bin elev1_ground                                33508          1          -    Covered              
+        bin elev1_floor_1                               33182          1          -    Covered              
+        bin elev1_floor_2                               33105          1          -    Covered              
+        bin elev1_floor_3                               33520          1          -    Covered              
+        bin elev1_floor_4                               33718          1          -    Covered              
+    Coverpoint e2_location_cp                         100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin elev2_basement                              33347          1          -    Covered              
+        bin elev2_ground                                33405          1          -    Covered              
+        bin elev2_floor_1                               33262          1          -    Covered              
+        bin elev2_floor_2                               33513          1          -    Covered              
+        bin elev2_floor_3                               33400          1          -    Covered              
+        bin elev2_floor_4                               33074          1          -    Covered              
+    Coverpoint e1_up_cp                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_up1                                    199089          1          -    Covered              
+        bin high_up1                                      912          1          -    Covered              
+    Coverpoint e1_down_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_down1                                  198911          1          -    Covered              
+        bin high_down1                                   1090          1          -    Covered              
+    Coverpoint e1_stop_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_stop1                                    2002          1          -    Covered              
+        bin high_stop1                                 197999          1          -    Covered              
+    Coverpoint e2_up_cp                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_up2                                    199047          1          -    Covered              
+        bin high_up2                                      954          1          -    Covered              
+    Coverpoint e2_down_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_down2                                  198952          1          -    Covered              
+        bin high_down2                                   1049          1          -    Covered              
+    Coverpoint e2_stop_cp                             100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin low_stop2                                    2003          1          -    Covered              
+        bin high_stop2                                 197998          1          -    Covered              
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+DIRECTIVE COVERAGE:
+--------------------------------------------------------------------------------------------
+Name                                     Design Design   Lang File(Line)      Hits Status    
+                                         Unit   UnitType                                     
+--------------------------------------------------------------------------------------------
+/Controller_top/DUT/assign_inst/no_duplicate_up_assignment_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(361)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/no_duplicate_down_assignment_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(370)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/e1_no_invalid_up_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(379)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/e2_no_invalid_up_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(388)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/e1_no_invalid_down_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(397)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/e2_no_invalid_down_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(406)
+                                                                              100001 Covered   
+/Controller_top/DUT/assign_inst/only_e1_free_gets_call_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(416)
+                                                                                 1 Covered   
+/Controller_top/DUT/assign_inst/busy_e1_can_serve_call_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(426)
+                                                                                 8 Covered   
+/Controller_top/DUT/assign_inst/busy_e2_can_serve_call_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(435)
+                                                                                10 Covered   
+/Controller_top/DUT/assign_inst/equal_distance_e1_priority_cover 
+                                         Elevator_Assign Verilog  SVA  Elevator_Assign.sv(445)
+                                                                                19 Covered   
+/Controller_top/DUT/Elevator_1/no_simultaneous_movement_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(407)
+                                                                              100001 Covered   
+/Controller_top/DUT/Elevator_1/up_consistency_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(415)
+                                                                               386 Covered   
+/Controller_top/DUT/Elevator_1/down_consistency_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(423)
+                                                                               388 Covered   
+/Controller_top/DUT/Elevator_1/moving_not_stopped_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(431)
+                                                                               774 Covered   
+/Controller_top/DUT/Elevator_1/stopped_no_movement_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(439)
+                                                                              99227 Covered   
+/Controller_top/DUT/Elevator_1/doors_open_stops_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(448)
+                                                                              9945 Covered   
+/Controller_top/DUT/Elevator_1/doors_open_no_up_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(457)
+                                                                              9945 Covered   
+/Controller_top/DUT/Elevator_1/doors_open_no_down_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(466)
+                                                                              9945 Covered   
+/Controller_top/DUT/Elevator_1/stop_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(476)
+                                                                              11191 Covered   
+/Controller_top/DUT/Elevator_1/pending_up_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(486)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_1/pending_down_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(496)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_1/pending_internal_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(506)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_1/empty_correct_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(515)
+                                                                              100001 Covered   
+/Controller_top/DUT/Elevator_1/idle_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(523)
+                                                                               124 Covered   
+/Controller_top/DUT/Elevator_1/MOVE_UP_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(532)
+                                                                              4611 Covered   
+/Controller_top/DUT/Elevator_1/MOVE_DOWN_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(540)
+                                                                              4222 Covered   
+/Controller_top/DUT/Elevator_2/no_simultaneous_movement_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(407)
+                                                                              100001 Covered   
+/Controller_top/DUT/Elevator_2/up_consistency_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(415)
+                                                                               395 Covered   
+/Controller_top/DUT/Elevator_2/down_consistency_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(423)
+                                                                               376 Covered   
+/Controller_top/DUT/Elevator_2/moving_not_stopped_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(431)
+                                                                               771 Covered   
+/Controller_top/DUT/Elevator_2/stopped_no_movement_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(439)
+                                                                              99230 Covered   
+/Controller_top/DUT/Elevator_2/doors_open_stops_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(448)
+                                                                              9958 Covered   
+/Controller_top/DUT/Elevator_2/doors_open_no_up_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(457)
+                                                                              9958 Covered   
+/Controller_top/DUT/Elevator_2/doors_open_no_down_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(466)
+                                                                              9958 Covered   
+/Controller_top/DUT/Elevator_2/stop_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(476)
+                                                                              11286 Covered   
+/Controller_top/DUT/Elevator_2/pending_up_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(486)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_2/pending_down_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(496)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_2/pending_internal_update_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(506)
+                                                                              99688 Covered   
+/Controller_top/DUT/Elevator_2/empty_correct_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(515)
+                                                                              100001 Covered   
+/Controller_top/DUT/Elevator_2/idle_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(523)
+                                                                               143 Covered   
+/Controller_top/DUT/Elevator_2/MOVE_UP_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(532)
+                                                                              4614 Covered   
+/Controller_top/DUT/Elevator_2/MOVE_DOWN_to_door_open_cover 
+                                         Single_Elevator_Controller Verilog  SVA  Single_Elevator_Controller.sv(540)
+                                                                              4247 Covered   
+
+TOTAL DIRECTIVE COVERAGE: 100.00%  COVERS: 42
+
+ASSERTION RESULTS:
+--------------------------------------------------------------------
+Name                 File(Line)                   Failure      Pass 
+                                                  Count        Count
+--------------------------------------------------------------------
+/Controller_top/DUT/assign_inst/no_duplicate_up_assignment_assert
+                     Elevator_Assign.sv(360)            0          1
+/Controller_top/DUT/assign_inst/no_duplicate_down_assignment_assert
+                     Elevator_Assign.sv(369)            0          1
+/Controller_top/DUT/assign_inst/e1_no_invalid_up_assert
+                     Elevator_Assign.sv(378)            0          1
+/Controller_top/DUT/assign_inst/e2_no_invalid_up_assert
+                     Elevator_Assign.sv(387)            0          1
+/Controller_top/DUT/assign_inst/e1_no_invalid_down_assert
+                     Elevator_Assign.sv(396)            0          1
+/Controller_top/DUT/assign_inst/e2_no_invalid_down_assert
+                     Elevator_Assign.sv(405)            0          1
+/Controller_top/DUT/assign_inst/only_e1_free_gets_call_assert
+                     Elevator_Assign.sv(415)            0          1
+/Controller_top/DUT/assign_inst/busy_e1_can_serve_call_assert
+                     Elevator_Assign.sv(425)            0          1
+/Controller_top/DUT/assign_inst/busy_e2_can_serve_call_assert
+                     Elevator_Assign.sv(434)            0          1
+/Controller_top/DUT/assign_inst/equal_distance_e1_priority_assert
+                     Elevator_Assign.sv(444)            0          1
+/Controller_top/DUT/Elevator_1/no_simultaneous_movement_assert
+                     Single_Elevator_Controller.sv(406)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/up_consistency_assert
+                     Single_Elevator_Controller.sv(414)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/down_consistency_assert
+                     Single_Elevator_Controller.sv(422)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/moving_not_stopped_assert
+                     Single_Elevator_Controller.sv(430)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/stopped_no_movement_assert
+                     Single_Elevator_Controller.sv(438)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/doors_open_stops_assert
+                     Single_Elevator_Controller.sv(447)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/doors_open_no_up_assert
+                     Single_Elevator_Controller.sv(456)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/doors_open_no_down_assert
+                     Single_Elevator_Controller.sv(465)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/stop_assert
+                     Single_Elevator_Controller.sv(475)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/pending_up_update_assert
+                     Single_Elevator_Controller.sv(485)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/pending_down_update_assert
+                     Single_Elevator_Controller.sv(495)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/pending_internal_update_assert
+                     Single_Elevator_Controller.sv(505)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/empty_correct_assert
+                     Single_Elevator_Controller.sv(514)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/idle_to_door_open_assert
+                     Single_Elevator_Controller.sv(522)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/MOVE_UP_to_door_open_assert
+                     Single_Elevator_Controller.sv(531)
+                                                        0          1
+/Controller_top/DUT/Elevator_1/MOVE_DOWN_to_door_open_assert
+                     Single_Elevator_Controller.sv(539)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/no_simultaneous_movement_assert
+                     Single_Elevator_Controller.sv(406)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/up_consistency_assert
+                     Single_Elevator_Controller.sv(414)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/down_consistency_assert
+                     Single_Elevator_Controller.sv(422)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/moving_not_stopped_assert
+                     Single_Elevator_Controller.sv(430)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/stopped_no_movement_assert
+                     Single_Elevator_Controller.sv(438)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/doors_open_stops_assert
+                     Single_Elevator_Controller.sv(447)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/doors_open_no_up_assert
+                     Single_Elevator_Controller.sv(456)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/doors_open_no_down_assert
+                     Single_Elevator_Controller.sv(465)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/stop_assert
+                     Single_Elevator_Controller.sv(475)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/pending_up_update_assert
+                     Single_Elevator_Controller.sv(485)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/pending_down_update_assert
+                     Single_Elevator_Controller.sv(495)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/pending_internal_update_assert
+                     Single_Elevator_Controller.sv(505)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/empty_correct_assert
+                     Single_Elevator_Controller.sv(514)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/idle_to_door_open_assert
+                     Single_Elevator_Controller.sv(522)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/MOVE_UP_to_door_open_assert
+                     Single_Elevator_Controller.sv(531)
+                                                        0          1
+/Controller_top/DUT/Elevator_2/MOVE_DOWN_to_door_open_assert
+                     Single_Elevator_Controller.sv(539)
+                                                        0          1
+/Controller_top/tb/#anonblk#96893746#25#4#/#ublk#96893746#26/immed__29
+                     C:/Users/ThinkPad/OneDrive - Faculty of Engineering Ain Shams University/Desktop/siemens/single elevator tb/Elevator_Controller_TB.sv(29)
+                                                        0          1
+
+Total Coverage By Instance (filtered view): 91.56%
+
